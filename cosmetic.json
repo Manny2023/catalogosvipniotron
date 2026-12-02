@@ -5,6 +5,11 @@
       "color": "#2E7D32",
       "items": [
         {
+          "titulo": "OUTLET",
+          "img": "https://lh3.googleusercontent.com/d/1tNc-CA9tEb1vYRibTT9xcgwuFwCAAFCz=w1000",
+          "link": "https://drive.google.com/file/d/1tNc-CA9tEb1vYRibTT9xcgwuFwCAAFCz/view?usp=drive_link"
+        },
+        {
           "titulo": "Sport",
           "img": "https://lh3.googleusercontent.com/d/1ls09yF2c9XHVPgrUKXCiMHo29zz8f6ly=w1000",
           "link": "https://drive.google.com/file/d/1ls09yF2c9XHVPgrUKXCiMHo29zz8f6ly/view?usp=drive_link"
@@ -170,183 +175,19 @@
       ]
     },
     {
-      "titulo": "Cyzone Catálogos",
-      "color": "#800080",
-      "items": [
-        {
-          "titulo": "campaña 18 2026",
-          "img": "https://lh3.googleusercontent.com/d/1ImIdlML_rKgP4bZdSnvWrXW70VqRqo-o=w1000",
-          "link": "https://drive.google.com/file/d/1ImIdlML_rKgP4bZdSnvWrXW70VqRqo-o/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17 2026",
-          "img": "https://lh3.googleusercontent.com/d/1LXEbRcTAwUrWbTYYOBEdd1cw_mmj-uyb=w1000",
-          "link": "https://drive.google.com/file/d/1LXEbRcTAwUrWbTYYOBEdd1cw_mmj-uyb/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 16 2026",
-          "img": "https://lh3.googleusercontent.com/d/1wLd1mfnxj5Xb5IOjNGTW0Be7B7UQFQG3=w1000",
-          "link": "https://drive.google.com/file/d/1wLd1mfnxj5Xb5IOjNGTW0Be7B7UQFQG3/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 15 2026",
-          "img": "https://lh3.googleusercontent.com/d/1buUhH0smONqJYQ_pxbXytI2pWkdT9kXG=w1000",
-          "link": "https://drive.google.com/file/d/1buUhH0smONqJYQ_pxbXytI2pWkdT9kXG/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 14 2026",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/07/mx_cyzone_2026_catalogo_14-246x300.webp",
-          "link": "https://drive.google.com/file/d/1TGFHzxuxTfm-li4V1h44d1ex0IGx7VjU/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 13 2026",
-          "img": "https://nuevasrevistas.com/revistas/mx/cyzone/2026_catalogo_13/1.webp",
-          "link": "https://drive.google.com/file/d/1WX1dZZeh2vL4BJrK-X3YhSGPGGhx_sp0/view?usp=sharing"
-        },
-        {
-          "titulo": "Campaña 12 2026",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/06/mx_cyzone_2026_catalogo_12-246x300.webp",
-          "link": "https://drive.google.com/file/d/1taKHCDNy_Em0argNv82EPlYEH40I2dmf/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "Esika Catálogos",
-      "color": "#ff0000",
-      "items": [
-        {
-          "titulo": "campaña 18 2026",
-          "img": "https://lh3.googleusercontent.com/d/18Ywj3UZ5UauAE0N3Mxp6Vu4TEZbiWoPX=w1000",
-          "link": "https://drive.google.com/file/d/18Ywj3UZ5UauAE0N3Mxp6Vu4TEZbiWoPX/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17 2026",
-          "img": "https://lh3.googleusercontent.com/d/1Wz6Xgh9BCEVFLP_s6hR04z9fXJ0CFKGy=w1000",
-          "link": "https://drive.google.com/file/d/1Wz6Xgh9BCEVFLP_s6hR04z9fXJ0CFKGy/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 16 2026",
-          "img": "https://lh3.googleusercontent.com/d/1jTVZQkmTzyavHGj5B3NCv-o0DkM15A3X=w1000",
-          "link": "https://drive.google.com/file/d/1jTVZQkmTzyavHGj5B3NCv-o0DkM15A3X/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 15 2026",
-          "img": "https://lh3.googleusercontent.com/d/1hBRM5zZsskHcIy0g7mb4E4ufIVb4boBR=w1000",
-          "link": "https://drive.google.com/file/d/1hBRM5zZsskHcIy0g7mb4E4ufIVb4boBR/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 14",
-          "img": "https://nuevasrevistas.com/wp-content/cache/seraphinite-accelerator/s/m/d/img/fe9df34636ded69cb210a39f6921575c.6726.webp",
-          "link": "https://drive.google.com/file/d/14IQY55aVWORTs0b1pcsqMTGNM5sBCWe2/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "Lbel Catálogos",
-      "color": "#ffbf00",
-      "items": [
-        {
-          "titulo": "campaña 18 2026",
-          "img": "https://lh3.googleusercontent.com/d/1wCd-j7CVhZaw7AcluiQ9S4Q3u5q41dES=w1000",
-          "link": "https://drive.google.com/file/d/1wCd-j7CVhZaw7AcluiQ9S4Q3u5q41dES/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17 2026",
-          "img": "https://lh3.googleusercontent.com/d/1EE_9eqTaiZPgcctX9zANA8Sm8Lgf5Omi=w1000",
-          "link": "https://drive.google.com/file/d/1EE_9eqTaiZPgcctX9zANA8Sm8Lgf5Omi/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 16 2026",
-          "img": "https://lh3.googleusercontent.com/d/1B6K8QbWW7vcSLQ5a72zWvoDDRfORoMSy=w1000",
-          "link": "https://drive.google.com/file/d/1B6K8QbWW7vcSLQ5a72zWvoDDRfORoMSy/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 15 2026",
-          "img": "https://lh3.googleusercontent.com/d/1hsrFWNMO84z5I0PPSyfIjqE7ZgaDSq9K=w1000",
-          "link": "https://drive.google.com/file/d/1hsrFWNMO84z5I0PPSyfIjqE7ZgaDSq9K/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 14 2026",
-          "img": "https://nuevasrevistas.com/revistas/mx/lbel/2026_catalogo_14/1.webp",
-          "link": "https://drive.google.com/file/d/1auviCDRP1OAygoVNkPGZDmJ8RVofMUqJ/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 13 2026",
-          "img": "https://nuevasrevistas.com/revistas/mx/lbel/2026_catalogo_13/1.webp",
-          "link": "https://drive.google.com/file/d/1hIhune9AmooH0lFDwMU-JhIVNzywRhS8/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 12 2026",
-          "img": "https://nuevasrevistas.com/revistas/mx/lbel/2026_catalogo_12/1.webp",
-          "link": "https://drive.google.com/file/d/1GPdclrLeHlgjZFrDNf7IMkcsFu4gCJAt/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 11 2026",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/05/mx_lbel_2026_catalogo_11-246x300.webp",
-          "link": "https://drive.google.com/file/d/1lgKt26bE8Q6w8Cnlg2_L9IqjjpV_oAWR/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "Fuller Catálogos",
-      "color": "#ff0000",
-      "items": [
-        {
-          "titulo": "campaña 15",
-          "img": "https://lh3.googleusercontent.com/d/16aSpHX9MEdj2y1vHdHjXfWc9dbDUSv9G=w1000",
-          "link": "https://drive.google.com/file/d/16aSpHX9MEdj2y1vHdHjXfWc9dbDUSv9G/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 14",
-          "img": "https://lh3.googleusercontent.com/d/1WLDma3Hk-NJNaTUAvaHq6nZCX4se85Py=w1000",
-          "link": "https://drive.google.com/file/d/1WLDma3Hk-NJNaTUAvaHq6nZCX4se85Py/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 13",
-          "img": "https://lh3.googleusercontent.com/d/1r_yM_rL1BklfE6tSWn4mmfCoSLDODDSM=w1000",
-          "link": "https://drive.google.com/file/d/1r_yM_rL1BklfE6tSWn4mmfCoSLDODDSM/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 12",
-          "img": "https://lh3.googleusercontent.com/d/1E4J_30YJCd_PgsxGsNJ1JpmYpq_mb0MA=w1000",
-          "link": "https://drive.google.com/file/d/1E4J_30YJCd_PgsxGsNJ1JpmYpq_mb0MA/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 11",
-          "img": "https://lh3.googleusercontent.com/d/1_1QeSrkPGGz7lWehBvjGPNWZl97GBM7S=w1000",
-          "link": "https://drive.google.com/file/d/1_1QeSrkPGGz7lWehBvjGPNWZl97GBM7S/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 10",
-          "img": "https://lh3.googleusercontent.com/d/1XQTrwq7EDcasb7TZPf3UI7049byBU26h=w1000",
-          "link": "https://drive.google.com/file/d/1XQTrwq7EDcasb7TZPf3UI7049byBU26h/view?usp=drive_link"
-        },
-        {
-          "titulo": "CAMPAÑA 9",
-          "img": "https://lh3.googleusercontent.com/d/1dl9K86GLyX81V1Oka_Vxwtb7FY9UoW49=w1000",
-          "link": "https://drive.google.com/file/d/1dl9K86GLyX81V1Oka_Vxwtb7FY9UoW49/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 8",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/07/mx_fuller_2026_catalogo_08_2-193x300.webp",
-          "link": "https://drive.google.com/file/d/1teL4aOcZL0DETYc8rBYmJX0t2XnxpJr1/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 7",
-          "img": "http://nuevasrevistas.com/wp-content/uploads/2026/06/mx_fuller_2026_catalogo_07-193x300.webp",
-          "link": "https://drive.google.com/file/d/1h2BKQImL3sBd5p00qCZWhR8Pi48FgRaq/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 6",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/06/mx_fuller_2026_catalogo_06-193x300.webp",
-          "link": "https://drive.google.com/file/d/1JksSmmOQBcFG8cn8kbyeOXEa45_Ubvtz/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "Jafra Catálogos",
+      "titulo": "jafr",
       "color": "#800040",
       "items": [
+        {
+          "titulo": "Diciembre",
+          "img": "https://lh3.googleusercontent.com/d/1QtBP96LfhLBDrlldawMQtu2-46hWRUCw=w1000",
+          "link": "https://drive.google.com/file/d/1QtBP96LfhLBDrlldawMQtu2-46hWRUCw/view?usp=drive_link"
+        },
+        {
+          "titulo": "Noviembre",
+          "img": "https://lh3.googleusercontent.com/d/1xreh744sTwJBAAxByxfmqZ_w5WLIpP3-=w1000",
+          "link": "https://drive.google.com/file/d/1xreh744sTwJBAAxByxfmqZ_w5WLIpP3-/view?usp=drive_link"
+        },
         {
           "titulo": "OCTUBRE",
           "img": "https://lh3.googleusercontent.com/d/1mRj7-hP1LDMswCNuUS7PxdwQ-O5VAGt0=w1000",
@@ -366,36 +207,6 @@
           "titulo": "JULIO",
           "img": "https://nuevasrevistas.com/wp-content/uploads/2026/07/mx_jafra_2026_catalogo_07_julio-245x300.webp",
           "link": "https://drive.google.com/file/d/1Y1SVQfP0tDA_u8Tn_LguRSsq24JjEr_U/view?usp=drive_link"
-        },
-        {
-          "titulo": "JUNIO",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/05/1-1-236x300.webp",
-          "link": "https://drive.google.com/file/d/1Lu88VVoZ7BogVFz_r7yMX61CmB-oxnjc/view?usp=drive_link"
-        },
-        {
-          "titulo": "MAYO",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/04/1-5-245x300.webp",
-          "link": "https://drive.google.com/file/d/1Tb3DaMKBdXo0MYikqbl6XAibq6MXVM_z/view?usp=drive_link"
-        },
-        {
-          "titulo": "ABRIL 2026",
-          "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhs8fCio5nkbpZhmZYSV28iiTWjzt_WrncqLt42XZoLpKYXtne0Nsrzxfz_rhD_Upljx0Z87siGgX1kzOs6NwBYEUCOl5a4FXxGuBLbZ0vkVrDIYprJE5pvKmjgmJshUa4wn5bxfcGWTSiDdlsod4XBpgGBXtRZJ_iewyl-C-CXdsQwqlDJ9Vp07lnYeb0/s400/catalogo-jafra-abril-2026-ofertas-mexico-001.jpg",
-          "link": "https://drive.google.com/file/d/1jTFVYv0V8UaNr-STZzAG9oHyeWrYyjlN/view?usp=drive_link"
-        },
-        {
-          "titulo": "MARZO",
-          "img": "http://nuevasrevistas.com/wp-content/uploads/2026/02/1-50-211x300.webp",
-          "link": "https://drive.google.com/file/d/1LHYGKsrjIsJI_K9V41zF8gnocDeYtQJW/view?usp=drive_link"
-        },
-        {
-          "titulo": "FEBRERO",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/01/1-74-212x300.webp",
-          "link": "https://drive.google.com/file/d/19DvIjmbTqk6XymK8SeN4CMbRN077pb_K/view?usp=drive_link"
-        },
-        {
-          "titulo": "ENERO 2026",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2024/12/1-45-210x300.webp",
-          "link": "https://drive.google.com/file/d/1f84bX6eV38A4bDSJ3q9j0pWDewdY5QvL/view?usp=drive_link"
         }
       ]
     },
@@ -466,6 +277,11 @@
       "color": "#2E7D32",
       "items": [
         {
+          "titulo": "campaña 1 2027",
+          "img": "https://lh3.googleusercontent.com/d/14IhjoK5if83ZEXVNSDuNOfyydc6uE0Vb=w1000",
+          "link": "https://drive.google.com/file/d/14IhjoK5if83ZEXVNSDuNOfyydc6uE0Vb/view?usp=drive_link"
+        },
+        {
           "titulo": "campaña 16",
           "img": "https://lh3.googleusercontent.com/d/1eT1KBAmFpLXA_HL4p2VivmvT2lzFyQSP=w1000",
           "link": "https://drive.google.com/file/d/1eT1KBAmFpLXA_HL4p2VivmvT2lzFyQSP/view?usp=drive_link"
@@ -479,26 +295,6 @@
           "titulo": "campaña 14 2026",
           "img": "https://lh3.googleusercontent.com/d/1RBp_fZrJhZX1LXV8CGNSacIpQWWkDsUI=w1000",
           "link": "https://drive.google.com/file/d/1RBp_fZrJhZX1LXV8CGNSacIpQWWkDsUI/view?usp=drive_link"
-        },
-        {
-          "titulo": " campaña 13",
-          "img": "https://lh3.googleusercontent.com/d/1C-fnMsdUC63wbwjVCKIINRx9dJ8iCGNH=w1000",
-          "link": "https://drive.google.com/file/d/1C-fnMsdUC63wbwjVCKIINRx9dJ8iCGNH/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 12",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/08/mx_oriflame_2026_catalogo_12-224x300.webp",
-          "link": "https://drive.google.com/file/d/1Cwiy6OWHP-ZBjfjT_y014CVIDLryY0De/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 11",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/07/mx_oriflame_2026_catalogo_11-224x300.webp",
-          "link": "https://drive.google.com/file/d/1IeCyYPcm3BjQCniQQLPxiuuDMTmEmGAO/view?usp=drive_link"
-        },
-        {
-          "titulo": "Campaña 10",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/06/mx_oriflame_2026_catalogo_10-224x300.webp",
-          "link": "https://drive.google.com/file/d/1813lM1F6amazFSHgxC1FgVdVcLx1OPfW/view?usp=drive_link"
         }
       ]
     },
@@ -709,6 +505,11 @@
       "color": "#ff0000",
       "items": [
         {
+          "titulo": "DICIEMBRE",
+          "img": "https://lh3.googleusercontent.com/d/1Z2x5I_zwJCqHVKPyWzHKoR30HSuNAqez=w1000",
+          "link": "https://drive.google.com/file/d/1Z2x5I_zwJCqHVKPyWzHKoR30HSuNAqez/view?usp=drive_link"
+        },
+        {
           "titulo": "Octubre",
           "img": "https://lh3.googleusercontent.com/d/1BewpJxw9ao5pa_XTm0BhVI4JS80D8-3l=w1000",
           "link": "https://drive.google.com/file/d/1BewpJxw9ao5pa_XTm0BhVI4JS80D8-3l/view?usp=drive_link"
@@ -727,31 +528,6 @@
           "titulo": "JULIO",
           "img": "https://nuevasrevistas.com/wp-content/uploads/2026/07/mx_zemart_2026_catalogo_07_julio-253x300.webp",
           "link": "https://drive.google.com/file/d/1F2UzHPYQHK1D7x6w3u1S7xdPVouecKSY/view?usp=drive_link"
-        },
-        {
-          "titulo": "JUNIO",
-          "img": "https://nuevasrevistas.com/revistas/mx/zermat/2026_catalogo_06_junio/1.webp",
-          "link": "https://drive.google.com/file/d/185v56ceGTWNu3gFO9IVa2D2IFMf51fXj/view?usp=drive_link"
-        },
-        {
-          "titulo": "MAYO",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/05/1-253x300.webp",
-          "link": "https://drive.google.com/file/d/1lkyuMd6whemLKXNVMOJPuZdNwQEwoB0D/view?usp=drive_link"
-        },
-        {
-          "titulo": "ABRIL",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2025/04/1-101-253x300.webp",
-          "link": "https://drive.google.com/file/d/1JhyutM48dMfj_IUUGaKi4jC5etyfcs1X/view?usp=drive_link"
-        },
-        {
-          "titulo": "MARZO",
-          "img": "https://nuevasrevistas.com/wp-content/uploads/2026/03/1-1-229x300.webp",
-          "link": "https://drive.google.com/file/d/1UEq4r6pcKLCVwoflIRtahbj0AK4DUGVj/view?usp=drive_link"
-        },
-        {
-          "titulo": "FEBRERO",
-          "img": "https://nuevasrevistas.com/revistas/mx/zemart/2026_catalogo_02_febrero/1.webp",
-          "link": "https://drive.google.com/file/d/1bsYUE9G8Fea99FH6tkJnKwDhHCciGVFE/view?usp=drive_link"
         }
       ]
     }
