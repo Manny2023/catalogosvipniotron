@@ -1,194 +1,254 @@
 {
   "filas": [
     {
-      "titulo": "SV L",
+      "titulo": "Bolivia — L'Bel",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "SV L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF=w1000",
-          "link": "https://drive.google.com/file/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF/view?usp=sharing"
+          "titulo": "L'Bel · Bolivia · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS=w1000",
+          "link": "https://drive.google.com/file/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS/view?usp=sharing"
         },
         {
-          "titulo": "SV L 202618",
-          "img": "https://lh3.googleusercontent.com/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP=w1000",
-          "link": "https://drive.google.com/file/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP/view?usp=sharing"
+          "titulo": "L'Bel · Bolivia · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG=w1000",
+          "link": "https://drive.google.com/file/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Bolivia · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1JVtjooXyvA3D2qm-dxsDW_YwT93G5rS_=w1000",
+          "link": "https://drive.google.com/file/d/1JVtjooXyvA3D2qm-dxsDW_YwT93G5rS_/view?usp=sharing"
         }
       ]
     },
     {
-      "titulo": "PR L",
+      "titulo": "Chile — L'Bel",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "PR L 202702",
-          "img": "https://lh3.googleusercontent.com/d/11749BKAH-oMwPjG25goJcsrm6hiVgKaZ=w1000",
-          "link": "https://drive.google.com/file/d/11749BKAH-oMwPjG25goJcsrm6hiVgKaZ/view?usp=sharing"
+          "titulo": "L'Bel · Chile · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL=w1000",
+          "link": "https://drive.google.com/file/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL/view?usp=sharing"
         },
         {
-          "titulo": "PR L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE=w1000",
-          "link": "https://drive.google.com/file/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE/view?usp=sharing"
+          "titulo": "L'Bel · Chile · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1FJL0-W5jjXvGOIM508EwprZhzokY8HJS=w1000",
+          "link": "https://drive.google.com/file/d/1FJL0-W5jjXvGOIM508EwprZhzokY8HJS/view?usp=sharing"
         },
         {
-          "titulo": "PR L 202613",
-          "img": "https://lh3.googleusercontent.com/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6=w1000",
-          "link": "https://drive.google.com/file/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6/view?usp=sharing"
+          "titulo": "L'Bel · Chile · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1SPgZKsmrVdysRw_YSaSI7Epyqle_MLxB=w1000",
+          "link": "https://drive.google.com/file/d/1SPgZKsmrVdysRw_YSaSI7Epyqle_MLxB/view?usp=sharing"
         }
       ]
     },
     {
-      "titulo": "PE L",
+      "titulo": "Colombia — L'Bel",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "PE L 202702",
-          "img": "https://lh3.googleusercontent.com/d/1QSZhayG4lFsMlqg6FsDAc_T7U37nStpc=w1000",
-          "link": "https://drive.google.com/file/d/1QSZhayG4lFsMlqg6FsDAc_T7U37nStpc/view?usp=sharing"
+          "titulo": "L'Bel · Colombia · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1RAzsNUk8BsindXvfNVTlyQCatSekEBsR=w1000",
+          "link": "https://drive.google.com/file/d/1RAzsNUk8BsindXvfNVTlyQCatSekEBsR/view?usp=sharing"
         },
         {
-          "titulo": "PE L 202701",
-          "img": "https://lh3.googleusercontent.com/d/13b5zM6rflMAmC5d3lOTu_sM7NXBkwIB2=w1000",
-          "link": "https://drive.google.com/file/d/13b5zM6rflMAmC5d3lOTu_sM7NXBkwIB2/view?usp=sharing"
+          "titulo": "L'Bel · Colombia · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1ZxTnf_NndgDBRv0dPtxJOhjvkwChJZLT=w1000",
+          "link": "https://drive.google.com/file/d/1ZxTnf_NndgDBRv0dPtxJOhjvkwChJZLT/view?usp=sharing"
         },
         {
-          "titulo": "PE L 202618",
-          "img": "https://lh3.googleusercontent.com/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy=w1000",
-          "link": "https://drive.google.com/file/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy/view?usp=sharing"
+          "titulo": "L'Bel · Colombia · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1-slFoJJ42EZ1iws78LiP8b-N6GBCe3CL=w1000",
+          "link": "https://drive.google.com/file/d/1-slFoJJ42EZ1iws78LiP8b-N6GBCe3CL/view?usp=sharing"
         }
       ]
     },
     {
-      "titulo": "PA L",
+      "titulo": "Costa Rica — L'Bel",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "PA L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1UvvSMJjiMRr3DwI6ZOW-scsRrGxsQXvC=w1000",
-          "link": "https://drive.google.com/file/d/1UvvSMJjiMRr3DwI6ZOW-scsRrGxsQXvC/view?usp=sharing"
-        },
-        {
-          "titulo": "PA L 202618",
-          "img": "https://lh3.googleusercontent.com/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE=w1000",
-          "link": "https://drive.google.com/file/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "MX L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "MX L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1ssnghWuqALTZJdTys_tc8Tt4ntDBEQBP=w1000",
-          "link": "https://drive.google.com/file/d/1ssnghWuqALTZJdTys_tc8Tt4ntDBEQBP/view?usp=sharing"
-        },
-        {
-          "titulo": "MX L 202618",
-          "img": "https://lh3.googleusercontent.com/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk=w1000",
-          "link": "https://drive.google.com/file/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "GT L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "GT L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV=w1000",
-          "link": "https://drive.google.com/file/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV/view?usp=sharing"
-        },
-        {
-          "titulo": "GT L 202618",
-          "img": "https://lh3.googleusercontent.com/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4=w1000",
-          "link": "https://drive.google.com/file/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "EC L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "EC L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1tEUQV3iPRhOnXk6km1GxSRuGjW9eW1j_=w1000",
-          "link": "https://drive.google.com/file/d/1tEUQV3iPRhOnXk6km1GxSRuGjW9eW1j_/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "DO L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "DO L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1CJynhyhfkzikYHEtSrUYwRzbCUX3wPT4=w1000",
-          "link": "https://drive.google.com/file/d/1CJynhyhfkzikYHEtSrUYwRzbCUX3wPT4/view?usp=sharing"
-        },
-        {
-          "titulo": "DO L 202618",
-          "img": "https://lh3.googleusercontent.com/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l=w1000",
-          "link": "https://drive.google.com/file/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "CR L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "CR L 202702",
+          "titulo": "L'Bel · Costa Rica · Campaña 02 · 2027",
           "img": "https://lh3.googleusercontent.com/d/1otJ1vJHy5TiMSxN51Ns_AHcm1fLZqgbV=w1000",
           "link": "https://drive.google.com/file/d/1otJ1vJHy5TiMSxN51Ns_AHcm1fLZqgbV/view?usp=sharing"
         },
         {
-          "titulo": "CR L 202701",
+          "titulo": "L'Bel · Costa Rica · Campaña 01 · 2027",
           "img": "https://lh3.googleusercontent.com/d/1IFRKh-k2yfo5gqtWhjFbBSW1CXIuDtnL=w1000",
           "link": "https://drive.google.com/file/d/1IFRKh-k2yfo5gqtWhjFbBSW1CXIuDtnL/view?usp=sharing"
         },
         {
-          "titulo": "CR L 202618",
+          "titulo": "L'Bel · Costa Rica · Campaña 18 · 2026",
           "img": "https://lh3.googleusercontent.com/d/1_RiCaP4VOI38i5DVSRjlz6pWspfCgNwf=w1000",
           "link": "https://drive.google.com/file/d/1_RiCaP4VOI38i5DVSRjlz6pWspfCgNwf/view?usp=sharing"
         }
       ]
     },
     {
-      "titulo": "CO L",
+      "titulo": "Ecuador — L'Bel",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "CO L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1RAzsNUk8BsindXvfNVTlyQCatSekEBsR=w1000",
-          "link": "https://drive.google.com/file/d/1RAzsNUk8BsindXvfNVTlyQCatSekEBsR/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "CL L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "CL L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL=w1000",
-          "link": "https://drive.google.com/file/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL/view?usp=sharing"
-        }
-      ]
-    },
-    {
-      "titulo": "BO L",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "BO L 202701",
-          "img": "https://lh3.googleusercontent.com/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS=w1000",
-          "link": "https://drive.google.com/file/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS/view?usp=sharing"
+          "titulo": "L'Bel · Ecuador · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1tEUQV3iPRhOnXk6km1GxSRuGjW9eW1j_=w1000",
+          "link": "https://drive.google.com/file/d/1tEUQV3iPRhOnXk6km1GxSRuGjW9eW1j_/view?usp=sharing"
         },
         {
-          "titulo": "BO L 202618",
-          "img": "https://lh3.googleusercontent.com/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG=w1000",
-          "link": "https://drive.google.com/file/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG/view?usp=sharing"
+          "titulo": "L'Bel · Ecuador · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1pD220q9kVnGGfoJqLsv3NgYTlz2dYJ6h=w1000",
+          "link": "https://drive.google.com/file/d/1pD220q9kVnGGfoJqLsv3NgYTlz2dYJ6h/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Ecuador · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1Mwu2R3gsl-Xp6MEVRu82kpQ6asT2Vlr9=w1000",
+          "link": "https://drive.google.com/file/d/1Mwu2R3gsl-Xp6MEVRu82kpQ6asT2Vlr9/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "El Salvador — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · El Salvador · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF=w1000",
+          "link": "https://drive.google.com/file/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · El Salvador · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP=w1000",
+          "link": "https://drive.google.com/file/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · El Salvador · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1HnYfWO1Wrrpr8XgrudAgLAPBE9sIP2e0=w1000",
+          "link": "https://drive.google.com/file/d/1HnYfWO1Wrrpr8XgrudAgLAPBE9sIP2e0/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "Guatemala — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · Guatemala · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV=w1000",
+          "link": "https://drive.google.com/file/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Guatemala · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4=w1000",
+          "link": "https://drive.google.com/file/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Guatemala · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1hJ_Gx4xqy-3u6svMrK3oCvTAH3xl9VxS=w1000",
+          "link": "https://drive.google.com/file/d/1hJ_Gx4xqy-3u6svMrK3oCvTAH3xl9VxS/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "México — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · México · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1ssnghWuqALTZJdTys_tc8Tt4ntDBEQBP=w1000",
+          "link": "https://drive.google.com/file/d/1ssnghWuqALTZJdTys_tc8Tt4ntDBEQBP/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · México · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk=w1000",
+          "link": "https://drive.google.com/file/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · México · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1SZ4zWKOm7fnHx4_8S2VfZ9sv4kWVJY9w=w1000",
+          "link": "https://drive.google.com/file/d/1SZ4zWKOm7fnHx4_8S2VfZ9sv4kWVJY9w/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "Panamá — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · Panamá · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1UvvSMJjiMRr3DwI6ZOW-scsRrGxsQXvC=w1000",
+          "link": "https://drive.google.com/file/d/1UvvSMJjiMRr3DwI6ZOW-scsRrGxsQXvC/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Panamá · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE=w1000",
+          "link": "https://drive.google.com/file/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Panamá · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1wkg1EhEquaAqfOP7W_fOctfyUjKoy5lj=w1000",
+          "link": "https://drive.google.com/file/d/1wkg1EhEquaAqfOP7W_fOctfyUjKoy5lj/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "Perú — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · Perú · Campaña 02 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1QSZhayG4lFsMlqg6FsDAc_T7U37nStpc=w1000",
+          "link": "https://drive.google.com/file/d/1QSZhayG4lFsMlqg6FsDAc_T7U37nStpc/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Perú · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/13b5zM6rflMAmC5d3lOTu_sM7NXBkwIB2=w1000",
+          "link": "https://drive.google.com/file/d/13b5zM6rflMAmC5d3lOTu_sM7NXBkwIB2/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Perú · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy=w1000",
+          "link": "https://drive.google.com/file/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "Puerto Rico — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · Puerto Rico · Campaña 02 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/11749BKAH-oMwPjG25goJcsrm6hiVgKaZ=w1000",
+          "link": "https://drive.google.com/file/d/11749BKAH-oMwPjG25goJcsrm6hiVgKaZ/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Puerto Rico · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE=w1000",
+          "link": "https://drive.google.com/file/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · Puerto Rico · Campaña 13 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6=w1000",
+          "link": "https://drive.google.com/file/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "República Dominicana — L'Bel",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "L'Bel · República Dominicana · Campaña 01 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1CJynhyhfkzikYHEtSrUYwRzbCUX3wPT4=w1000",
+          "link": "https://drive.google.com/file/d/1CJynhyhfkzikYHEtSrUYwRzbCUX3wPT4/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · República Dominicana · Campaña 18 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l=w1000",
+          "link": "https://drive.google.com/file/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l/view?usp=sharing"
+        },
+        {
+          "titulo": "L'Bel · República Dominicana · Campaña 17 · 2026",
+          "img": "https://lh3.googleusercontent.com/d/1z_eYojWdeK9yuwNY6d0tgC2gafjo6CRW=w1000",
+          "link": "https://drive.google.com/file/d/1z_eYojWdeK9yuwNY6d0tgC2gafjo6CRW/view?usp=sharing"
         }
       ]
     }
