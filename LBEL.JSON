@@ -1,239 +1,194 @@
 {
   "filas": [
     {
-      "titulo": "mexico",
+      "titulo": "SV L",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk=w1000",
-          "link": "https://drive.google.com/file/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1EE_9eqTaiZPgcctX9zANA8Sm8Lgf5Omi=w1000",
-          "link": "https://drive.google.com/file/d/1EE_9eqTaiZPgcctX9zANA8Sm8Lgf5Omi/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 16",
-          "img": "https://lh3.googleusercontent.com/d/1B6K8QbWW7vcSLQ5a72zWvoDDRfORoMSy=w1000",
-          "link": "https://drive.google.com/file/d/1B6K8QbWW7vcSLQ5a72zWvoDDRfORoMSy/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 15",
-          "img": "https://lh3.googleusercontent.com/d/1hsrFWNMO84z5I0PPSyfIjqE7ZgaDSq9K=w1000",
-          "link": "https://drive.google.com/file/d/1hsrFWNMO84z5I0PPSyfIjqE7ZgaDSq9K/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "bolivia",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 1 2027",
-          "img": "https://lh3.googleusercontent.com/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS=w1000",
-          "link": "https://drive.google.com/file/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG=w1000",
-          "link": "https://drive.google.com/file/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1NtOXZU7wkAaxla4En6SX5LPesUzunYZs=w1000",
-          "link": "https://drive.google.com/file/d/1NtOXZU7wkAaxla4En6SX5LPesUzunYZs/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "costa rica",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1_RiCaP4VOI38i5DVSRjlz6pWspfCgNwf=w1000",
-          "link": "https://drive.google.com/file/d/1_RiCaP4VOI38i5DVSRjlz6pWspfCgNwf/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1hMS6wQzR_ilbA7YdItVHpa0feMCpDaKR=w1000",
-          "link": "https://drive.google.com/file/d/1hMS6wQzR_ilbA7YdItVHpa0feMCpDaKR/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "colombia",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1if6zh-17nD3Ha9aOG3YfoTWF7DfLslbQ=w1000",
-          "link": "https://drive.google.com/file/d/1if6zh-17nD3Ha9aOG3YfoTWF7DfLslbQ/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1Rmpb1AUys5f4-m4LzPQqMdGod4kzM4da=w1000",
-          "link": "https://drive.google.com/file/d/1Rmpb1AUys5f4-m4LzPQqMdGod4kzM4da/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "chile",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/11WGWrfMJaouCxS92JnhBnXfNolY0n6oR=w1000",
-          "link": "https://drive.google.com/file/d/11WGWrfMJaouCxS92JnhBnXfNolY0n6oR/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1yY88y-femTnStaZ-AoTDCsMIv-kOfN2f=w1000",
-          "link": "https://drive.google.com/file/d/1yY88y-femTnStaZ-AoTDCsMIv-kOfN2f/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "ecuador",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1vBlSgwV4Vmxwj6KEmXY88oIVQez9Yr47=w1000",
-          "link": "https://drive.google.com/file/d/1vBlSgwV4Vmxwj6KEmXY88oIVQez9Yr47/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1oZp0ycESGv0Rmcrm-UFftgQQECfnCLZE=w1000",
-          "link": "https://drive.google.com/file/d/1oZp0ycESGv0Rmcrm-UFftgQQECfnCLZE/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "el salvador",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 1 2027",
+          "titulo": "SV L 202701",
           "img": "https://lh3.googleusercontent.com/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF=w1000",
-          "link": "https://drive.google.com/file/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF/view?usp=drive_link"
+          "link": "https://drive.google.com/file/d/1Xxm621MtEqltiAHheFCTNLGl-5NeU4AF/view?usp=sharing"
         },
         {
-          "titulo": "campaña 18",
+          "titulo": "SV L 202618",
           "img": "https://lh3.googleusercontent.com/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP=w1000",
-          "link": "https://drive.google.com/file/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1DXO_fb5BkN04kE5Qt2i1Zf-eO1oykKbT=w1000",
-          "link": "https://drive.google.com/file/d/1DXO_fb5BkN04kE5Qt2i1Zf-eO1oykKbT/view?usp=drive_link"
+          "link": "https://drive.google.com/file/d/1jos6JfdWf0ULVlELE6J8aigiGV-ebXpP/view?usp=sharing"
         }
       ]
     },
     {
-      "titulo": "guatemala",
+      "titulo": "PR L",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "campaña 1 2027",
-          "img": "https://lh3.googleusercontent.com/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV=w1000",
-          "link": "https://drive.google.com/file/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV/view?usp=drive_link"
+          "titulo": "PR L 202702",
+          "img": "https://lh3.googleusercontent.com/d/11749BKAH-oMwPjG25goJcsrm6hiVgKaZ=w1000",
+          "link": "https://drive.google.com/file/d/11749BKAH-oMwPjG25goJcsrm6hiVgKaZ/view?usp=sharing"
         },
         {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4=w1000",
-          "link": "https://drive.google.com/file/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1_rqFQKDDOpe5eDWnnMzG7MWeIVm8jz6-=w1000",
-          "link": "https://drive.google.com/file/d/1_rqFQKDDOpe5eDWnnMzG7MWeIVm8jz6-/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 16",
-          "img": "https://lh3.googleusercontent.com/d/1yPBsVFnCsGkAxn7G3WJH0ty3R6pPqWeE=w1000",
-          "link": "https://drive.google.com/file/d/1yPBsVFnCsGkAxn7G3WJH0ty3R6pPqWeE/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "republica domina",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l=w1000",
-          "link": "https://drive.google.com/file/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1jRXO4S_3_S2qtLyC_Otsrt-5-5WtFJML=w1000",
-          "link": "https://drive.google.com/file/d/1jRXO4S_3_S2qtLyC_Otsrt-5-5WtFJML/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "Puerto Rico",
-      "color": "#2E7D32",
-      "items": [
-        {
-          "titulo": " campaña 1 2027",
+          "titulo": "PR L 202701",
           "img": "https://lh3.googleusercontent.com/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE=w1000",
-          "link": "https://drive.google.com/file/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE/view?usp=drive_link"
+          "link": "https://drive.google.com/file/d/1wP4FvKwaS0ee5pNo8fy6_sEU_SawIXiE/view?usp=sharing"
         },
         {
-          "titulo": "campaña 13",
+          "titulo": "PR L 202613",
           "img": "https://lh3.googleusercontent.com/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6=w1000",
-          "link": "https://drive.google.com/file/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6/view?usp=drive_link"
-        },
-        {
-          "titulo": "campaña 12",
-          "img": "https://lh3.googleusercontent.com/d/1cn7as_-eXWpFXy_d6rpw3enV06F2Z5Hx=w1000",
-          "link": "https://drive.google.com/file/d/1cn7as_-eXWpFXy_d6rpw3enV06F2Z5Hx/view?usp=drive_link"
+          "link": "https://drive.google.com/file/d/119hLPUoYaZNd5dvdxUanDLvY2EqilaA6/view?usp=sharing"
         }
       ]
     },
     {
-      "titulo": "panama",
+      "titulo": "PE L",
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "campaña 18",
-          "img": "https://lh3.googleusercontent.com/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE=w1000",
-          "link": "https://drive.google.com/file/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE/view?usp=drive_link"
+          "titulo": "PE L 202702",
+          "img": "https://lh3.googleusercontent.com/d/1QSZhayG4lFsMlqg6FsDAc_T7U37nStpc=w1000",
+          "link": "https://drive.google.com/file/d/1QSZhayG4lFsMlqg6FsDAc_T7U37nStpc/view?usp=sharing"
         },
         {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1SxjqjNDYlPoEkrVs4T2yPc1AsjyeYSw4=w1000",
-          "link": "https://drive.google.com/file/d/1SxjqjNDYlPoEkrVs4T2yPc1AsjyeYSw4/view?usp=drive_link"
-        }
-      ]
-    },
-    {
-      "titulo": "peru",
-      "color": "#2E7D32",
-      "items": [
+          "titulo": "PE L 202701",
+          "img": "https://lh3.googleusercontent.com/d/13b5zM6rflMAmC5d3lOTu_sM7NXBkwIB2=w1000",
+          "link": "https://drive.google.com/file/d/13b5zM6rflMAmC5d3lOTu_sM7NXBkwIB2/view?usp=sharing"
+        },
         {
-          "titulo": "campaña 18",
+          "titulo": "PE L 202618",
           "img": "https://lh3.googleusercontent.com/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy=w1000",
-          "link": "https://drive.google.com/file/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy/view?usp=drive_link"
+          "link": "https://drive.google.com/file/d/1G_lnVPfLAyymzd2pYqmXSc6Mraw4JcXy/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "PA L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "PA L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1UvvSMJjiMRr3DwI6ZOW-scsRrGxsQXvC=w1000",
+          "link": "https://drive.google.com/file/d/1UvvSMJjiMRr3DwI6ZOW-scsRrGxsQXvC/view?usp=sharing"
         },
         {
-          "titulo": "campaña 17",
-          "img": "https://lh3.googleusercontent.com/d/1Lwt7zuIj21vhjBTkfgr0BTzTlkB_uiOo=w1000",
-          "link": "https://drive.google.com/file/d/1Lwt7zuIj21vhjBTkfgr0BTzTlkB_uiOo/view?usp=drive_link"
+          "titulo": "PA L 202618",
+          "img": "https://lh3.googleusercontent.com/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE=w1000",
+          "link": "https://drive.google.com/file/d/1h3d7aLAzjZTTYvbuoiBuW-eXmYzDvuTE/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "MX L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "MX L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1ssnghWuqALTZJdTys_tc8Tt4ntDBEQBP=w1000",
+          "link": "https://drive.google.com/file/d/1ssnghWuqALTZJdTys_tc8Tt4ntDBEQBP/view?usp=sharing"
         },
         {
-          "titulo": "campaña 16",
-          "img": "https://lh3.googleusercontent.com/d/1GgTS3bBHjj-gtLHxiAS7tbzz1a4g7yn7=w1000",
-          "link": "https://drive.google.com/file/d/1GgTS3bBHjj-gtLHxiAS7tbzz1a4g7yn7/view?usp=drive_link"
+          "titulo": "MX L 202618",
+          "img": "https://lh3.googleusercontent.com/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk=w1000",
+          "link": "https://drive.google.com/file/d/1uJ6IuSiJSsB4qdZJhrozh1BZMyEoSvrk/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "GT L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "GT L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV=w1000",
+          "link": "https://drive.google.com/file/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV/view?usp=sharing"
         },
         {
-          "titulo": "campaña 15",
-          "img": "https://lh3.googleusercontent.com/d/1TnD_Y2AwvNUzn-wZSmAlldhkpVENHomQ=w1000",
-          "link": "https://drive.google.com/file/d/1TnD_Y2AwvNUzn-wZSmAlldhkpVENHomQ/view?usp=drive_link"
+          "titulo": "GT L 202618",
+          "img": "https://lh3.googleusercontent.com/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4=w1000",
+          "link": "https://drive.google.com/file/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "EC L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "EC L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1tEUQV3iPRhOnXk6km1GxSRuGjW9eW1j_=w1000",
+          "link": "https://drive.google.com/file/d/1tEUQV3iPRhOnXk6km1GxSRuGjW9eW1j_/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "DO L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "DO L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1CJynhyhfkzikYHEtSrUYwRzbCUX3wPT4=w1000",
+          "link": "https://drive.google.com/file/d/1CJynhyhfkzikYHEtSrUYwRzbCUX3wPT4/view?usp=sharing"
+        },
+        {
+          "titulo": "DO L 202618",
+          "img": "https://lh3.googleusercontent.com/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l=w1000",
+          "link": "https://drive.google.com/file/d/1SR4Tx9oRYhqqO0V5oTwtL_iTLZlVh8-l/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "CR L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "CR L 202702",
+          "img": "https://lh3.googleusercontent.com/d/1otJ1vJHy5TiMSxN51Ns_AHcm1fLZqgbV=w1000",
+          "link": "https://drive.google.com/file/d/1otJ1vJHy5TiMSxN51Ns_AHcm1fLZqgbV/view?usp=sharing"
+        },
+        {
+          "titulo": "CR L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1IFRKh-k2yfo5gqtWhjFbBSW1CXIuDtnL=w1000",
+          "link": "https://drive.google.com/file/d/1IFRKh-k2yfo5gqtWhjFbBSW1CXIuDtnL/view?usp=sharing"
+        },
+        {
+          "titulo": "CR L 202618",
+          "img": "https://lh3.googleusercontent.com/d/1_RiCaP4VOI38i5DVSRjlz6pWspfCgNwf=w1000",
+          "link": "https://drive.google.com/file/d/1_RiCaP4VOI38i5DVSRjlz6pWspfCgNwf/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "CO L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "CO L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1RAzsNUk8BsindXvfNVTlyQCatSekEBsR=w1000",
+          "link": "https://drive.google.com/file/d/1RAzsNUk8BsindXvfNVTlyQCatSekEBsR/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "CL L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "CL L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL=w1000",
+          "link": "https://drive.google.com/file/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "BO L",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "BO L 202701",
+          "img": "https://lh3.googleusercontent.com/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS=w1000",
+          "link": "https://drive.google.com/file/d/1KjGT84Jzfhw2rUh7p7JIkETAqwm-6iyS/view?usp=sharing"
+        },
+        {
+          "titulo": "BO L 202618",
+          "img": "https://lh3.googleusercontent.com/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG=w1000",
+          "link": "https://drive.google.com/file/d/1BEuCfJZo8erKy2cg6-3Qe4-KfdVdOKpG/view?usp=sharing"
         }
       ]
     }
