@@ -26,6 +26,11 @@
       "color": "#2E7D32",
       "items": [
         {
+          "titulo": "L'Bel · Chile · Campaña 02 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/1KbzliCiuDbyTqMjJP8H4uiD64_ynVZIH=w1000",
+          "link": "https://drive.google.com/file/d/1KbzliCiuDbyTqMjJP8H4uiD64_ynVZIH/view?usp=sharing"
+        },
+        {
           "titulo": "L'Bel · Chile · Campaña 01 · 2027",
           "img": "https://lh3.googleusercontent.com/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL=w1000",
           "link": "https://drive.google.com/file/d/1-AFX20F2SF9f5r2Kg2Kkp3skt8IDzMWL/view?usp=sharing"
@@ -34,11 +39,6 @@
           "titulo": "L'Bel · Chile · Campaña 18 · 2026",
           "img": "https://lh3.googleusercontent.com/d/1FJL0-W5jjXvGOIM508EwprZhzokY8HJS=w1000",
           "link": "https://drive.google.com/file/d/1FJL0-W5jjXvGOIM508EwprZhzokY8HJS/view?usp=sharing"
-        },
-        {
-          "titulo": "L'Bel · Chile · Campaña 17 · 2026",
-          "img": "https://lh3.googleusercontent.com/d/1SPgZKsmrVdysRw_YSaSI7Epyqle_MLxB=w1000",
-          "link": "https://drive.google.com/file/d/1SPgZKsmrVdysRw_YSaSI7Epyqle_MLxB/view?usp=sharing"
         }
       ]
     },
@@ -131,6 +131,11 @@
       "color": "#2E7D32",
       "items": [
         {
+          "titulo": "L'Bel · Guatemala · Campaña 02 · 2027",
+          "img": "https://lh3.googleusercontent.com/d/19AYuKr5cODXsmsKcc4mx4nDDo6D7Va0R=w1000",
+          "link": "https://drive.google.com/file/d/19AYuKr5cODXsmsKcc4mx4nDDo6D7Va0R/view?usp=sharing"
+        },
+        {
           "titulo": "L'Bel · Guatemala · Campaña 01 · 2027",
           "img": "https://lh3.googleusercontent.com/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV=w1000",
           "link": "https://drive.google.com/file/d/1IXoJGKQ8a2FS_bfjt2WhwwmKgGzBo4fV/view?usp=sharing"
@@ -139,11 +144,6 @@
           "titulo": "L'Bel · Guatemala · Campaña 18 · 2026",
           "img": "https://lh3.googleusercontent.com/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4=w1000",
           "link": "https://drive.google.com/file/d/196HgpBMhH9spL93AIPt8BSatJJ2uFhv4/view?usp=sharing"
-        },
-        {
-          "titulo": "L'Bel · Guatemala · Campaña 17 · 2026",
-          "img": "https://lh3.googleusercontent.com/d/1hJ_Gx4xqy-3u6svMrK3oCvTAH3xl9VxS=w1000",
-          "link": "https://drive.google.com/file/d/1hJ_Gx4xqy-3u6svMrK3oCvTAH3xl9VxS/view?usp=sharing"
         }
       ]
     },
